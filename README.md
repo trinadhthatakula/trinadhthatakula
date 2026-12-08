@@ -80,18 +80,18 @@ I build cross-platform solutions with a focus on type safety, state management, 
   <img src="https://img.shields.io/badge/Project-VALHALLA-5D3F6A?style=for-the-badge&logo=linux&logoColor=white" alt="Valhalla FOSS" />
 </a>
 
+- [**trinadhthatakula/WADB**](https://github.com/trinadhthatakula/WADB) - Android library for same-device wireless ADB pairing, authenticated shell commands, and interactive terminals.
 - [**trinadhthatakula/keystore-validator**](https://github.com/trinadhthatakula/keystore-validator) - Inspect Android signing certificates and APK fingerprints locally in your browser.
 - [**trinadhthatakula/ProjectForge**](https://github.com/trinadhthatakula/ProjectForge) - Project discovery, kickoff planning, and specialist team orchestration skill
 - [**trinadhthatakula/TavernForge**](https://github.com/trinadhthatakula/TavernForge) - Offline-first Android companion for authoring and validating SillyTavern character cards and lorebooks.
-- [**trinadhthatakula/TelegramDownloader**](https://github.com/trinadhthatakula/TelegramDownloader) - 
 
 ### 📝 Latest Activity
 
-- [**trinadhthatakula/Odin**](https://github.com/trinadhthatakula/Odin) - Kotlin-first root shell &#43; RootService IPC for Android (in-house libsu fork). (6 days ago)
+- [**trinadhthatakula/WADB**](https://github.com/trinadhthatakula/WADB) - Android library for same-device wireless ADB pairing, authenticated shell commands, and interactive terminals. (today)
+- [**trinadhthatakula/Odin**](https://github.com/trinadhthatakula/Odin) - Kotlin-first root shell &#43; RootService IPC for Android (in-house libsu fork). (1 week ago)
 - [**trinadhthatakula/Thor**](https://github.com/trinadhthatakula/Thor) - Thor - Android App Manager and App Installer utility (1 week ago)
 - [**trinadhthatakula/Asgard**](https://github.com/trinadhthatakula/Asgard) -  (1 week ago)
 - [**trinadhthatakula/keystore-validator**](https://github.com/trinadhthatakula/keystore-validator) - Inspect Android signing certificates and APK fingerprints locally in your browser. (2 weeks ago)
-- [**trinadhthatakula/TelegramDownloader**](https://github.com/trinadhthatakula/TelegramDownloader) -  (3 weeks ago)
 
 <div align="center">
   <br/>
