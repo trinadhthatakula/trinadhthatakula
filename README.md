@@ -87,11 +87,11 @@ I build cross-platform solutions with a focus on type safety, state management, 
 
 ### 📝 Latest Activity
 
-- [**trinadhthatakula/WADB**](https://github.com/trinadhthatakula/WADB) - Android library for same-device wireless ADB pairing, authenticated shell commands, and interactive terminals. (4 days ago)
+- [**trinadhthatakula/yt-dlpx**](https://github.com/trinadhthatakula/yt-dlpx) - A Python app which gives UI to yt-dlp  (1 day ago)
+- [**trinadhthatakula/WADB**](https://github.com/trinadhthatakula/WADB) - Android library for same-device wireless ADB pairing, authenticated shell commands, and interactive terminals. (5 days ago)
 - [**trinadhthatakula/Odin**](https://github.com/trinadhthatakula/Odin) - Kotlin-first root shell &#43; RootService IPC for Android (in-house libsu fork). (1 week ago)
-- [**trinadhthatakula/Thor**](https://github.com/trinadhthatakula/Thor) - Thor - Android App Manager and App Installer utility (1 week ago)
+- [**trinadhthatakula/Thor**](https://github.com/trinadhthatakula/Thor) - Thor - Android App Manager and App Installer utility (2 weeks ago)
 - [**trinadhthatakula/Asgard**](https://github.com/trinadhthatakula/Asgard) -  (2 weeks ago)
-- [**trinadhthatakula/keystore-validator**](https://github.com/trinadhthatakula/keystore-validator) - Inspect Android signing certificates and APK fingerprints locally in your browser. (3 weeks ago)
 
 <div align="center">
   <br/>
