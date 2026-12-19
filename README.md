@@ -89,8 +89,8 @@ I build cross-platform solutions with a focus on type safety, state management, 
 
 - [**trinadhthatakula/Odin**](https://github.com/trinadhthatakula/Odin) - Kotlin-first root shell &#43; RootService IPC for Android (in-house libsu fork). (today)
 - [**trinadhthatakula/Thor**](https://github.com/trinadhthatakula/Thor) - Thor - Android App Manager and App Installer utility (today)
-- [**trinadhthatakula/WADB**](https://github.com/trinadhthatakula/WADB) - Android library for same-device wireless ADB pairing, authenticated shell commands, and interactive terminals. (4 days ago)
-- [**trinadhthatakula/yt-dlpx**](https://github.com/trinadhthatakula/yt-dlpx) - A Python app which gives UI to yt-dlp  (6 days ago)
+- [**trinadhthatakula/WADB**](https://github.com/trinadhthatakula/WADB) - Android library for same-device wireless ADB pairing, authenticated shell commands, and interactive terminals. (5 days ago)
+- [**trinadhthatakula/yt-dlpx**](https://github.com/trinadhthatakula/yt-dlpx) - A Python app which gives UI to yt-dlp  (1 week ago)
 - [**trinadhthatakula/Asgard**](https://github.com/trinadhthatakula/Asgard) -  (3 weeks ago)
 
 <div align="center">
